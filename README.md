@@ -20,5 +20,5 @@ Looking ahead, I am interested in extending these ideas to:
 
 ### 📫 Contact
 
-- Email: 2024302121143@whu.edu.cn
+- Email: yuanxidong@whu.edu.cn
 - Google Scholar: https://scholar.google.com/citations?user=RiMHq7EAAAAJ
